@@ -1,0 +1,85 @@
+{
+  "code": "EULJI-DAEJEON",
+  "title": "SMASH EULJI DAEJEON",
+  "school": "을지대",
+  "fullName": "을지대학교",
+  "campusName": "을지대학교 대전캠퍼스",
+  "tagline": "을지대를 부셔 (시험기간 스트레스 해소)",
+  "description": "을지대학교 대전캠퍼스를 3D로 부수고 지구 중심까지 파 내려가는 스트레스 해소 게임",
+  "ogAlt": "폭탄이 터지며 무너지는 을지대학교 대전캠퍼스 3D 화면과 SMASH EULJI DAEJEON 제목",
+  "url": "https://smash-univ.app/SMASH-EULJI-DAEJEON/",
+  "antipode": "우루과이 앞바다(남대서양)",
+  "osm": {
+    "type": "circle",
+    "center": "36.3330,127.4058,150"
+  },
+  "styles": {},
+  "supportKakao": "https://qr.kakaopay.com/FKcOJKyOy1f405462",
+  "supportToss": "supertoss://send?amount=1000&bank=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&accountNo=100123297463&origin=qr",
+  "hub": "https://smash-univ.app/",
+  "kakaoKey": "ff20552a5a51bc1fe0e0ecdecd217f35",
+  "goatcounter": "https://sassafras.goatcounter.com/count",
+  "supabaseUrl": "https://smash-rank.smash-rank.workers.dev",
+  "supabaseKey": "sb_publishable_9RcuLHwCWIpdzjqDvXMtIA_kicFhQ8g",
+  "exclude": [
+    {
+      "id": "way/768045618",
+      "n": "",
+      "why": "학교 건물 아님 — 주변 아파트"
+    },
+    {
+      "id": "way/764052740",
+      "n": "",
+      "why": "학교 건물 아님 — 주변 아파트"
+    },
+    {
+      "id": "way/768045617",
+      "n": "",
+      "why": "학교 건물 아님 — 주변 아파트"
+    },
+    {
+      "id": "way/764052738",
+      "n": "",
+      "why": "학교 건물 아님 — 주변 아파트"
+    },
+    {
+      "id": "way/764052739",
+      "n": "",
+      "why": "학교 건물 아님 — 주변 아파트"
+    },
+    {
+      "id": "way/764052742",
+      "n": "",
+      "why": "학교 건물 아님 — 주변 아파트"
+    },
+    {
+      "id": "way/764052741",
+      "n": "",
+      "why": "학교 건물 아님 — 주변 아파트"
+    },
+    {
+      "at": [
+        36.3325558,
+        127.4053974
+      ],
+      "n": "",
+      "why": "항공사진에 없음 — 숲, 항공사진에 건물 없음"
+    },
+    {
+      "at": [
+        36.3318577,
+        127.4057332
+      ],
+      "n": "",
+      "why": "항공사진에 없음 — 숲, 항공사진에 건물 없음"
+    },
+    {
+      "at": [
+        36.3328276,
+        127.4050202
+      ],
+      "n": "을지학원",
+      "why": "항공사진에 없음 — 숲, 항공사진에 건물 없음"
+    }
+  ]
+}

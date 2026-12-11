@@ -1,0 +1,34 @@
+{
+ "region": "대전 중구 목동",
+ "nameEn": "Eulji University Daejeon Campus",
+ "added": "2026-12-11",
+ "rank": 358,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "CNU-BOWOON",
+   "campus": "충남대학교 보운캠퍼스",
+   "km": 2.0
+  },
+  {
+   "code": "DTS",
+   "campus": "대전신학대학교",
+   "km": 2.5
+  },
+  {
+   "code": "HNU",
+   "campus": "한남대학교",
+   "km": 2.8
+  },
+  {
+   "code": "WSU",
+   "campus": "우송대학교 서캠퍼스",
+   "km": 3.6
+  },
+  {
+   "code": "PCU",
+   "campus": "배재대학교",
+   "km": 3.8
+  }
+ ]
+}
